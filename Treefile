@@ -1,0 +1,34 @@
+designtocode/
+├─ .expo/
+│  ├─ devices.json
+│  └─ README.md
+├─ assets/
+│  ├─ adaptive-icon.png
+│  ├─ favicon.png
+│  ├─ icon.png
+│  └─ splash-icon.png
+├─ src/
+│  └─ design-system/
+│     ├─ components/
+│     │  ├─ Button/
+│     │  │  └─ Button.tsx
+│     │  └─ Card/
+│     │     └─ card.tsx
+│     ├─ primitives/
+│     │  ├─ box.tsx
+│     │  └─ DS_Text.tsx
+│     ├─ theme/
+│     │  ├─ ThemeProvider.tsx
+│     │  └─ useTheme.ts
+│     ├─ utils/
+│     │  └─ style.ts
+│     └─ tokens.ts
+├─ .gitignore
+├─ .null.swp
+├─ app.json
+├─ App.tsx
+├─ index.ts
+├─ package-lock.json
+├─ package.json
+├─ Treefile
+└─ tsconfig.json
